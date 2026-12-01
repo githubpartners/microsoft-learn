@@ -1,0 +1,13 @@
+### YamlMime:ModuleUnit
+uid: learn.microservices-devops-aspnet-core.introduction
+metadata:
+  title: Introduction
+  description: Introduction
+  ms.date: 07/14/2025
+  author: codemillmatt
+  ms.author: masoucou
+  ms.topic: unit
+title: Introduction
+durationInMinutes: 1
+content: |
+  [!include[](includes/1-introduction.md)]

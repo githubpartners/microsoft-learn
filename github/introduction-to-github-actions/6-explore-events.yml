@@ -1,0 +1,13 @@
+### YamlMime:ModuleUnit
+uid: learn.wwl.introduction-to-github-actions.explore-events
+title: Explore events
+metadata:
+  title: Explore events
+  description: "Learn about events that trigger GitHub Actions workflows"
+  ms.date: 09/29/2025
+  author: petender
+  ms.author: petender
+  ms.topic: unit
+durationInMinutes: 3
+content: |
+  [!include[](includes/6-explore-events.md)]

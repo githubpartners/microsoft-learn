@@ -1,0 +1,104 @@
+### YamlMime:ModuleUnit
+uid: learn.wwl.implement-code-improvements-using-github-copilot-tools.knowledge-check
+title: Module assessment
+metadata:
+  title: Module assessment
+  description: "Knowledge check"
+  ms.date: 04/16/2026
+  author: buzahid
+  ms.author: buzahid
+  ms.topic: unit
+  ms.custom:
+  - N/A
+durationInMinutes: 8
+quiz:
+  title: "Check your knowledge"
+  questions:
+  - content: "How can GitHub Copilot help improve the modularity of a class using its agents?"
+    choices:
+    - content: "By suggesting potential refactoring updates based on the context of your codebase."
+      isCorrect: true
+      explanation: "Correct. GitHub Copilot can suggest refactoring updates to improve modularity, using context from your codebase and the selected agent."
+    - content: "By providing a detailed analysis of the class's dependencies."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't provide a detailed dependency analysis, but it can suggest improvements to enhance modularity."
+    - content: "By automatically rewriting the entire class."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't rewrite entire classes, but it can suggest improvements."
+  - content: "How does GitHub Copilot propose fixes for bugs in your code?"
+    choices:
+    - content: "By running automated tests and identifying the root cause."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't run automated tests, but it suggests possible fixes based on the context of the error or issue."
+    - content: "By suggesting code snippets and solutions based on the context of the error or issue."
+      isCorrect: true
+      explanation: "Correct. GitHub Copilot proposes fixes for bugs by suggesting code snippets and solutions based on the context of the error or issue, using smart actions or chat agents."
+    - content: "By comparing your code with a database of known bug patterns."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't compare your code with a database of known bug patterns, but it suggests possible fixes based on the context of the error or issue."
+  - content: "What is the purpose of code refactoring?"
+    choices:
+    - content: "To alter the external behavior or functionality of the code."
+      isCorrect: false
+      explanation: "Incorrect. Code refactoring doesn't change the external behavior or functionality of the code."
+    - content: "To improve the internal structure of the code without altering its external behavior or functionality."
+      isCorrect: true
+      explanation: "Correct. Code refactoring is a process that enhances readability, simplifies complexity, increases modularity, and improves reusability, often guided by suggestions from GitHub Copilot agents."
+    - content: "To add new features or enhancements to the code."
+      isCorrect: false
+      explanation: "Incorrect. Code refactoring isn't primarily about adding new features or enhancements, but about improving the internal structure of the code."
+  - content: "What is the benefit of using `#codebase` when constructing a prompt in GitHub Copilot Chat?"
+    choices:
+    - content: "It limits the search to only the currently open file."
+      isCorrect: false
+      explanation: "Incorrect. `#codebase` isn't limited to a single file. It searches across your entire project."
+    - content: "It downloads external code samples from GitHub.com into the current project."
+      isCorrect: false
+      explanation: "Incorrect. `#codebase` doesn't download external code. It performs a search within your local workspace."
+    - content: "It lets GitHub Copilot automatically find relevant files across the codebase by performing a code search."
+      isCorrect: true
+      explanation: "Correct. Using `#codebase` in a prompt lets GitHub Copilot search across your entire project to find the most relevant files and context for your request."
+  - content: "What is the primary benefit of using the Plan agent before handing a task off to the Agent in GitHub Copilot?"
+    choices:
+    - content: "The Plan agent runs terminal commands to prepare the workspace before the Agent begins making changes."
+      isCorrect: false
+      explanation: "Incorrect. The Plan agent doesn't run terminal commands. It analyzes your codebase and produces a structured implementation plan."
+    - content: "The Plan agent creates a structured, step-by-step implementation plan that you can review and confirm before any code changes are made."
+      isCorrect: true
+      explanation: "Correct. The Plan agent generates a detailed plan of what will be changed. You review it first, and only when it looks right do you hand it off to an implementation agent to execute."
+    - content: "The Plan agent automatically applies all suggested code changes and then presents a summary of what was done."
+      isCorrect: false
+      explanation: "Incorrect. The Plan agent creates a plan without making code changes. It's up to you to hand the plan off to an implementation agent when you're ready."
+  - content: "What is one key difference between 'Review selection' and 'Review changes' in GitHub Copilot code review?"
+    choices:
+    - content: "Review selection supports custom coding guidelines; Review changes does not."
+      isCorrect: false
+      explanation: "Incorrect. It's the other way around. Review changes supports custom coding guidelines; Review selection does not."
+    - content: "Review selection works only in the Source Control view; Review changes works in the code editor."
+      isCorrect: false
+      explanation: "Incorrect. Review selection works in the code editor where you highlight code. Review changes is accessed from the Source Control view."
+    - content: "Review selection is a standard feature available to all GitHub Copilot subscribers; Review changes is a premium feature with a per-person monthly quota."
+      isCorrect: true
+      explanation: "Correct. Review selection is available to all GitHub Copilot subscribers as a standard feature. Review changes is a premium feature available on Pro, Pro+, Business, and Enterprise plans, with a per-person monthly quota."
+  - content: "How does GitHub Copilot assist when a command fails to run in the terminal?"
+    choices:
+    - content: "It automatically reruns the command with corrected syntax and displays the new output."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't automatically rerun commands. It offers a Quick Fix option for you to review and act on."
+    - content: "It opens a new terminal window and runs a built-in diagnostic test."
+      isCorrect: false
+      explanation: "Incorrect. GitHub Copilot doesn't open new terminal windows or run diagnostic tests automatically."
+    - content: "It displays a sparkle icon in the terminal gutter that offers a Quick Fix to explain what happened and suggest a resolution."
+      isCorrect: true
+      explanation: "Correct. When a command fails in the terminal, GitHub Copilot shows a sparkle icon in the gutter. Selecting it opens a Quick Fix that explains the error and suggests how to resolve it."
+  - content: "How can you instruct GitHub Copilot to focus on specific concerns when reviewing your code?"
+    choices:
+    - content: "By selecting a specific programming language profile in Visual Studio Code settings."
+      isCorrect: false
+      explanation: "Incorrect. There's no language profile setting in Visual Studio Code that controls the focus of GitHub Copilot code review."
+    - content: "By running the `/fix` slash command before requesting a review."
+      isCorrect: false
+      explanation: "Incorrect. The `/fix` command is for fixing coding issues, not for customizing code review behavior."
+    - content: "By adding custom instructions to a `.github/copilot-instructions.md` file or path-specific `.instructions.md` files in the repository."
+      isCorrect: true
+      explanation: "Correct. You can customize how GitHub Copilot reviews your code by specifying repository-wide guidelines in `.github/copilot-instructions.md`, or path-specific guidelines in `.github/instructions/**/*.instructions.md` files."
