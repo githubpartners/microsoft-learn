@@ -132,7 +132,7 @@ To configure required reviewers:
    - **Dismiss stale pull request approvals when new commits are pushed**
    - **Require approval from someone other than the last pusher**
 
-Required reviews can’t be bypassed without admin permissions. They ensure that proposed changes are reviewed by another contributor or designated code owner before being merged.
+Required reviews help ensure that proposed changes receive the configured approvals before merging. By default, GitHub Copilot leaves comment reviews, which don't count toward required approvals. When administrators enable Copilot approvals in the applicable repository, organization, and enterprise settings, Copilot can submit approving reviews that satisfy required-approval rules. Other merge requirements, such as code owner reviews and passing status checks, still apply.
 
 For more details, see [About protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
 
