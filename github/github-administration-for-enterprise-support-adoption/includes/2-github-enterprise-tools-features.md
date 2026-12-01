@@ -108,7 +108,7 @@ Automation features help reduce human error, enforce coding standards, and strea
 | Feature                              | Description                                                                 |
 |--------------------------------------|-----------------------------------------------------------------------------|
 | **GitHub Advanced Security (GHAS)**  | Scans code for vulnerabilities and secrets.                                |
-| **GitHub Actions Minutes**           | Automate builds, tests, and deployments.                                   |
+| **GitHub Actions**                   | Automate builds, tests, and deployments.                                   |
 | **Automatic Security Updates**       | Keeps dependencies secure and up-to-date.                                  |
 
 ### Track Automation Usage
@@ -123,14 +123,13 @@ Automation features help reduce human error, enforce coding standards, and strea
 
 #### GitHub Actions
 
-1. Navigate to **Your enterprises > Settings > Billing > GitHub Actions**.
-2. Monitor usage against your monthly 50,000 minutes and 50 GB storage.
-3. Note runner usage costs:
-   - Linux: baseline.
-   - Windows: 2x Linux rate.
-   - macOS: 10x Linux rate.
+1. As an enterprise owner or billing manager, open your enterprise's **Billing & Licensing** tab.
+2. Select **Usage** or **Metered usage**, and filter for GitHub Actions.
+3. Monitor eligible runner costs against the GitHub Enterprise Cloud plan's monthly included compute usage, and artifact storage against its 50 GB allowance. The artifact storage allowance is shared with GitHub Packages.
 
-:::image type="content" source="../media/actions-minutes.png" alt-text="Screenshot of GitHub Actions minutes usage.":::
+GitHub calculates runner costs at the applicable per-minute rates, which depend on the operating system and runner size. Eligible costs draw from the same allowance as other eligible compute usage. The compute allowance resets at the start of each billing cycle. Additional billable usage is charged after the allowance is exhausted, subject to the account's budgets and payment settings. See [GitHub Actions included compute usage and storage](https://docs.github.com/billing/concepts/product-billing/github-actions#included-compute-usage-and-storage) for current plan-specific amounts.
+
+:::image type="content" source="../media/actions-minutes.png" alt-text="Screenshot of GitHub Actions usage.":::
 
 
 ## CI/CD Strategy in GitHub Enterprise
@@ -203,4 +202,3 @@ Choose tools that support continuous integration, delivery, or deployment with:
 - **Open standards**: Easy to adopt and train.
 - **Dynamic variables**: Centralized control for scaling workflows.
 - **Flexibility**: Adaptable across hybrid or cloud-native environments.
-
