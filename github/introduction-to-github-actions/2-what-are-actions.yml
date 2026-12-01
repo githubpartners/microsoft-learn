@@ -1,0 +1,13 @@
+### YamlMime:ModuleUnit
+uid: learn.wwl.introduction-to-github-actions.what-are-actions
+title: What are actions?
+metadata:
+  title: What are actions?
+  description: "Learn what GitHub Actions are and how they help automate development tasks"
+  ms.date: 09/29/2025
+  author: petender
+  ms.author: petender
+  ms.topic: unit
+durationInMinutes: 2
+content: |
+  [!include[](includes/2-what-are-actions.md)]

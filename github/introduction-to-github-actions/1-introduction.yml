@@ -1,0 +1,13 @@
+### YamlMime:ModuleUnit
+uid: learn.wwl.introduction-to-github-actions.introduction
+title: Introduction
+metadata:
+  title: Introduction
+  description: "Get started with GitHub Actions to automate your development workflows"
+  ms.date: 09/29/2025
+  author: petender
+  ms.author: petender
+  ms.topic: unit
+durationInMinutes: 2
+content: |
+  [!include[](includes/1-introduction.md)]
