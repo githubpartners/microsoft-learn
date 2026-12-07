@@ -1,6 +1,6 @@
 # Unit 6: Responsible AI for operational workflows
 
-An agent's output isn't ready just because it reports that it meets the requirements. Accept an agent's work based on evidence, and stop it the moment something looks wrong. You stay accountable for every deliverable, so you accept AI-assisted work only after you check it against its sources.
+An agent's output isn't ready just because the agent reports that it meets the requirements. Review the evidence before accepting the work, and stop the session if something looks wrong. You remain accountable for every deliverable, so accept AI-assisted work only after checking it against its sources.
 
 Before the agent starts, the task owner defines the requirements, limits, reviewers, escalation contacts, and evidence the owner will use to accept the result.
 
