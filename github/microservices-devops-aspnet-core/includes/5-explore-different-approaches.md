@@ -14,13 +14,15 @@ The different levels of support for features are where the two approaches vary. 
 
 |GitHub Actions  |Azure Pipelines  |
 |---------|---------|
-|Free for public repositories     |  Free for open source projects       |
-|Free for up to **2000** minutes per month for private repositories     | Free for up to **1800** minutes per month for private repositories        |
+|Standard GitHub-hosted runners are free for public repositories     |  Free for open source projects       |
+|Eligible runner usage in private repositories is covered up to the plan's shared monthly dollar-based compute allowance. See [plan-specific included usage](https://docs.github.com/billing/concepts/product-billing/github-actions#included-compute-usage-and-storage).     | Free for up to **1800** minutes per month for private repositories        |
 |Limited to **20** concurrent jobs     | Limited to **10** concurrent jobs        |
+
+After the included compute allowance is exhausted, additional billable GitHub Actions usage incurs charges at the applicable rates, subject to the account's payment settings and configured budgets. Payment restrictions or a budget configured to stop usage can block additional billable runs.
 
 Azure Pipelines has an advantage over GitHub Actions as it supports many different source repositories. Azure Pipelines supports GitHub, GitHub Enterprise Server, Bitbucket Cloud, Azure Repos Git and TFVC, Subversion, and External Git. GitHub Actions only support GitHub.
 
-If you have more complex CD/CD workflows, Azure Pipelines can be scaled to support your needs. Azure Pipelines supports multiple stages, multiple jobs, and multiple steps. GitHub Actions only support a single job with multiple steps. This flexibility can be combined with  automated testing scenarios.
+For more complex CI/CD workflows, Azure Pipelines supports multiple stages, jobs, and steps. GitHub Actions also supports multiple jobs with multiple steps. Jobs can run in parallel or sequentially through dependencies, and matrix jobs can test different configurations. Both approaches support automated testing as part of your build and deployment workflows.
 
 > [!NOTE]
 > When you create a new project in DevOps the free Azure Pipeline minutes might not be available. To request a free parallelism grant, fill out the [parallelism request form](https://aka.ms/azpipelines-parallelism-request). You'll need to do that before completing the next exercise.

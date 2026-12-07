@@ -261,7 +261,9 @@ To control access to larger runners, you can configure repository or organizatio
 
 #### Cost management
 
-Larger runners incur extra costs based on their usage. To manage costs, consider the following suggestions:
+Larger runners are billed based on usage, including in public repositories. For billing accounts on GitHub Team and GitHub Enterprise Cloud, larger-runner costs can draw from the plan's monthly included compute usage. GitHub Team includes $18 USD per month, and GitHub Enterprise Cloud includes $300 USD per month. This included amount is shared with other eligible compute usage and resets at the start of each billing cycle. After the included amount is exhausted, additional larger-runner usage is billed at the applicable rates. For current plan-specific included usage amounts, see [Included compute usage and storage](https://docs.github.com/billing/concepts/product-billing/github-actions#included-compute-usage-and-storage).
+
+To manage costs, consider the following suggestions:
 
 - Use larger runners only for workflows that require high resources.
 - Reduce runtime by optimizing workflows.

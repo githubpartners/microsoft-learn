@@ -16,7 +16,9 @@ The following table compares GitHub-hosted runners versus self-hosted runners. U
 | Receive automatic updates for the operating system, preinstalled packages and tools, and the self-hosted runner application. | Receive automatic updates for the self-hosted runner application only. You're responsible for updating the operating system and all other software.             |
 | GitHub managed and maintained.                                                                                        | Can use cloud services or local machines that you already pay for. Also are customizable to your hardware, operating system, software, and security requirements. |
 | Provide a clean instance for every job execution.                                                                            | Don't need to have a clean instance for every job execution.                                                                                                     |
-| Use free minutes on your GitHub plan, with per-minute rates applied after surpassing the free minutes.                       | Are free to use with GitHub Actions, but you're responsible for the cost of maintaining your runner machines.                                                   |
+| Eligible runner costs draw from the GitHub plan's monthly dollar-based included compute usage. After the allowance is exhausted, additional usage is billed at the applicable per-minute runner rates. | Are free to use with GitHub Actions, but you're responsible for the cost of maintaining your runner machines.                                                   |
+
+The included compute usage is shared with other eligible compute usage and resets at the start of each billing cycle. Runner execution is still metered by time; the allowance is expressed in dollars. Standard GitHub-hosted runners in public repositories remain free. Larger runners are billed even in public repositories, but their costs can draw from the included compute usage on GitHub Enterprise Cloud. Additional billable usage is subject to the account's budgets and payment settings. For current plan-specific allowances and rates, see [GitHub Actions billing](https://docs.github.com/billing/concepts/product-billing/github-actions).
 
 ## Manage runners for the enterprise
 
@@ -163,7 +165,7 @@ The following table compares GitHub-hosted runners versus self-hosted runners. U
 | Receive automatic updates for the operating system, preinstalled packages and tools, and the self-hosted runner application. | Receive automatic updates for the self-hosted runner application only. You're responsible for updating the operating system and all other software.             |
 | GitHub managed and maintained.                                                                                        | Can use cloud services or local machines that you already pay for. Also are customizable to your hardware, operating system, software, and security requirements. |
 | Provide a clean instance for every job execution.                                                                            | Don't need to have a clean instance for every job execution.                                                                                                     |
-| Use free minutes on your GitHub plan, with per-minute rates applied after surpassing the free minutes.                       | Are free to use with GitHub Actions, but you're responsible for the cost of maintaining your runner machines.                                                   |
+| Eligible runner costs draw from the GitHub plan's monthly dollar-based included compute usage. After the allowance is exhausted, additional usage is billed at the applicable per-minute runner rates. | Are free to use with GitHub Actions, but you're responsible for the cost of maintaining your runner machines.                                                   |
 
 
 #### Choosing the right operating system for runners
@@ -232,7 +234,7 @@ This section highlights the key differences between GitHub-hosted and self-hoste
 
 ##### 3. Performance & cost considerations
 
-- GitHub-hosted runners **provide a standard environment** but have **usage limits** (for example, free minutes per month for private repositories).  
+- GitHub-hosted runners **provide a standard environment**. Eligible costs in private repositories draw from the plan's **included compute usage**, with additional usage billed at the applicable per-minute rates after the allowance is exhausted.
 - Self-hosted runners **allow better performance tuning** (for example, running on high-end servers) but require **infrastructure and maintenance costs**.  
 
 ##### 4. Networking & access
@@ -246,11 +248,10 @@ This section highlights the key differences between GitHub-hosted and self-hoste
 
 - You need a **quick and easy setup** without infrastructure management.  
 - Your workflow **doesn’t require custom dependencies** beyond the preinstalled tools.  
-- You're working on an **open-source or public repository** with **free hosted runner minutes**.  
+- You're working on a **public repository** where **standard GitHub-hosted runners are free**.
 
 **Use Self-hosted runners if:**  
 
 - Your workflow requires **specific dependencies, configurations, or persistent states**.  
 - You need to **access private network resources** (for example, on-premises databases, internal services).  
 - You require **higher performance machines** for **large-scale CI/CD pipelines**.  
-
