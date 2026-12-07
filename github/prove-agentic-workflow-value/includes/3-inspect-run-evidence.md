@@ -122,4 +122,6 @@ To keep the counts consistent, use one row per request in a shared spreadsheet, 
 
 Mark missing evidence as "unavailable," never as zero or "passed." Follow the access and retention rules, and keep passwords, keys, and personal information out of the record.
 
-Logs and artifacts can expire.
+GitHub Actions logs and artifacts can expire. The repository's default retention period can be configured in **Settings** > **Actions** > **General**, within any limits set by the organization or enterprise. Changes to this setting apply only to new logs and artifacts. A workflow author can set a custom retention period for an individual artifact with `retention-days` in the upload step. For details, see [Managing GitHub Actions settings for a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+
+Check the retention period before the trial starts so the review can finish before the evidence expires. For an exact artifact expiration date, check `expires_at` in the [GitHub Actions artifacts REST API](https://docs.github.com/en/rest/actions/artifacts#get-an-artifact). If evidence needs to outlast the retention period, save only what's needed before it expires, in the team's approved location. Keep the run URL and attempt number with the saved evidence so reviewers can trace it back to the original run.

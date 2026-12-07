@@ -15,7 +15,7 @@ Before the trial, follow these steps:
 
 1. **Put the criteria in one checklist.** Name the reviewer, and write the criteria as a checklist in the workflow's **GitHub issue**, so every reviewer uses the same list before and after the trial. To set it up, create an issue and add a task list to its description.
 
-1. **Record the plan and its boundary.** **The trial plan** is a shared spreadsheet the reviewer can open. In it, record the amount of work (for example, ten requests), the time period, who accepts the result, and the evidence sources. In this example, the team member who owns the report accepts each summary. Also state your measurement boundary: which work, time, and costs you'll count. When you set the boundary now, nobody can change which costs count after the results arrive.
+1. **Record the plan and its boundary.** **The trial plan** is a shared spreadsheet the reviewer can open. In it, record the amount of work (for example, ten requests), the time period, who accepts the result, and the evidence sources. In this example, the team member who owns the report accepts each summary. Also state your measurement boundary: which work, time, and costs you'll count. Setting the boundary in advance prevents changes to which costs count after the results arrive.
 
 Count requests and attempts separately. A request is one piece of work. An **attempt** is one try at doing it. Example: a summary that needs one retry counts as one request and two attempts. Counting attempts as requests inflates the request count and hides retries.
 

@@ -42,6 +42,8 @@ Use the checklist as one connected decision: define the task, choose the model, 
 
 ## Learn more
 
+- [Work orchestration with GitHub Copilot](/training/modules/work-orchestration-github-copilot/) covers choosing a working surface, session mode, agent, and model for Copilot work.
+
 - [Best practices for using GitHub Copilot](https://docs.github.com/en/copilot/get-started/best-practices) covers choosing Copilot tools and providing helpful prompts and context.
 
 - [Copilot Agents application card](https://docs.github.com/en/copilot/responsible-use/agents) explains why people must supervise agents and check their output.

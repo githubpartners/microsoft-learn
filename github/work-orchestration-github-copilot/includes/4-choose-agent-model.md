@@ -114,7 +114,7 @@ Selecting an agent and model does not replace human judgment. The combination yo
 
 The strongest Copilot workflows therefore combine three decisions: **where the work happens, how much autonomy Copilot has, and which agent and model are best suited to the task.**
 
-In the next unit, you learn how to provide and manage the context Copilot needs so that the selected agent and model can work effectively.
+In the next unit, you'll learn how to provide and manage the context Copilot needs so that the selected agent and model can work effectively.
 
 
 

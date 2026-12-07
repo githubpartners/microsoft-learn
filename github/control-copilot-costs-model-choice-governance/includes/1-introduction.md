@@ -8,7 +8,7 @@ Teams spend time reading requests, preparing reports, and checking documents aga
 
 Copilot costs depend on the model, the information it processes, and the work it performs. Your role is to choose settings that fit the task, monitor usage, and decide what source-linked evidence makes the result acceptable. Spending fewer credits is useful only when the work still meets the requirements and leaves the approved sources unchanged.
 
-This module builds on Work orchestration with GitHub Copilot and focuses on the cost and governance consequences of those orchestration choices.
+This module assumes you already know how to choose a working surface, session mode, agent, and model for Copilot work. It focuses on the cost and governance consequences of those choices.
 
 In this module, you'll follow a fictional team updating a leadership report to match its approved figures. You'll use that task to investigate usage, choose a model, set boundaries for agentic work, identify the people with decision authority, and check the result before accepting it. The examples connect cost, risk, evidence, and accountability.
 
@@ -16,7 +16,7 @@ In this module, you'll follow a fictional team updating a leadership report to m
 
 By the end of this module, you'll be able to:
 
-- Explain what drives Copilot costs: tokens, context, model prices, GitHub AI Credits, and compute usage from Actions runners and cloud sandboxes.
+- Explain what drives Copilot costs: tokens, context, model prices, AI credits, and compute usage from Actions runners and cloud sandboxes.
 
 - Read usage reports, find the cause of an increase, and set spending controls.
 
@@ -28,8 +28,8 @@ By the end of this module, you'll be able to:
 
 ## Prerequisites
 
-- A GitHub account
+- A [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
 
-- A basic understanding of GitHub repositories, branches, commits, issues, and pull requests
+- A basic understanding of GitHub repositories, branches, commits, issues, and pull requests. For an overview, see [About GitHub and Git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git).
 
-- Familiarity with GitHub Copilot and its basic capabilities
+- Familiarity with GitHub Copilot and its basic capabilities. For an overview, see [What is GitHub Copilot?](https://docs.github.com/en/copilot/get-started/what-is-github-copilot)

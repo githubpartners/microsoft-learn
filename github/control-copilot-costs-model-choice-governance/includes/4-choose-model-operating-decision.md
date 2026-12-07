@@ -1,4 +1,4 @@
-# Unit 4: Choose a model for the task
+# Unit 4: Choose a model as an operating decision
 
 Compare models by the cost of producing a result that meets the same requirements, not by price alone. A cheaper model may need more corrections, and a more expensive model may add cost without improving the result.
 
@@ -45,7 +45,7 @@ What the examples show:
 
 - **The same job costs 100 times more on Example Reasoning Model D (150 credits) than on Example Fast Model A (1.5 credits).** Save the most expensive models for work that clearly needs them.
 
-- **"Most powerful" doesn't always mean "most expensive."** Example Reasoning Model C costs the same as Example Versatile Model B for the same tokens.
+- **"Most powerful" doesn't always mean "most expensive."** Two models in the table cost the same for the same number of tokens: Example Reasoning Model C and Example Versatile Model B.
 
 - **Long context costs more.** Some models charge a higher rate when a request goes above an input threshold. For example, suppose Example Reasoning Model D doubles its input price above 272,000 input tokens.
 
@@ -67,7 +67,7 @@ In the model menu, select the tier name in the **Auto** row, such as **Balance**
 
 - **Intelligence** prioritizes capability and can select a higher-priced model.
 
-All three tiers can use the same models, so no tier guarantees a fixed price. For a cost trial, select a specific model to keep the comparison consistent. Before you move to a more capable model or higher effort.
+All three tiers can use the same models, so no tier guarantees a fixed price. For a cost trial, select a specific model to keep the comparison consistent before you move to a more capable model or higher effort.
 
 ![The Auto model menu with Balance selected under Optimized for, alongside Efficiency and Intelligence.](../media/copilot-auto-tier-menu.png)
 
@@ -83,7 +83,7 @@ These factors affect what an Auto request costs:
 
 - **The tokens.** Your message, attachments, the conversation history, and the answer all count, the same as with a model you pick yourself.
 
-**Example:** Suppose you send the same job (100,000 input tokens and 10,000 output tokens) twice with Auto. For the first request, Auto picks Example Fast Model A, for an illustrative cost of 1.5 credits. For the second, Auto picks Example Versatile Model B, for an illustrative cost of 30 credits. The tokens and the setting are the same, but the second request costs twenty times as much because Auto chose a different model.
+For example, suppose you send the same job (100,000 input tokens and 10,000 output tokens) twice with Auto. For the first request, Auto picks Example Fast Model A, for an illustrative cost of 1.5 credits. For the second, Auto picks Example Versatile Model B, for an illustrative cost of 30 credits. The tokens and the setting are the same, but the second request costs twenty times as much because Auto chose a different model.
 
 Auto switches models only at natural breakpoints in a conversation, or when the work changes significantly, so it doesn't discard cached context with every message.
 

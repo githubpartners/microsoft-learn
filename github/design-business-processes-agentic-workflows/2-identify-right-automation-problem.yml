@@ -1,5 +1,5 @@
 ### YamlMime:ModuleUnit
-uid: learn.github.design-business-processes-agentic-workflows.2-indentify-right-automation-problem
+uid: learn.github.design-business-processes-agentic-workflows.2-identify-right-automation-problem
 title: Identify the right automation problem
 metadata:
   title: Identify the right automation problem
@@ -11,4 +11,4 @@ metadata:
   ms.prod: learning-azure
 durationInMinutes: 8
 content: |
-  [!include[](includes/2-indentify-right-automation-problem.md)]
+  [!include[](includes/2-identify-right-automation-problem.md)]

@@ -10,19 +10,19 @@ Suppose the task is to update a summary using an approved figures file. The agen
 
 - **Approve** when the agreement permits the next action and enough evidence supports it. Name the action, the evidence you checked, and the limits that still apply.
 
-    - **Example:** The summary now matches the approved figures, and no other files changed. You checked both, so you approve the correction.
+    - For example, the summary now matches the approved figures, and no other files changed. You checked both, so you approve the correction.
 
 - **Reject** when the proposed action is unacceptable or the agreement doesn't permit it. Explain which limit it crosses and whether the agent may propose another approach.
 
-    - **Example:** The agent proposes changing the approved figures to match the summary. The source file is outside the task, so reject that change.
+    - For example, the agent proposes changing the approved figures to match the summary. The source file is outside the task, so reject that change.
 
 - **Revise** when the goal is valid, but the proposed work has a specific problem. Explain what's wrong, the correction you need, and how to check it.
 
-    - **Example:** The approved figure is $16.8 million USD, but the summary says $16.9 million USD. Ask the agent to correct the number in the summary.
+    - For example, the approved figure is $16.8 million USD, but the summary says $16.9 million USD. Ask the agent to correct the number in the summary.
 
 - **Clarify** when the intended result is unclear or essential information is missing. Ask the question someone must answer before you choose the next action.
 
-    - **Example:** The summary includes a prediction for next quarter, but the source file has no figures for that quarter. The report owner decides whether to keep the prediction and how to label it.
+    - For example, the summary includes a prediction for next quarter, but the source file has no figures for that quarter. The report owner decides whether to keep the prediction and how to label it.
 
 ## Give feedback the agent can act on
 

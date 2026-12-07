@@ -1,6 +1,6 @@
-## **Unit 2 — Identify the Right Automation Problem**
+# **Unit 2 — Identify the Right Automation Problem**
 
-Start with a task people already perform and identify the difficulty you want to reduce. "Use AI to manage work" doesn't describe a result. "Prepare a source-linked summary of recent issues for a weekly planning meeting" identifies an audience, an output, and a purpose.
+Start with a task people already perform and identify the difficulty you want to reduce. "Use AI to manage work" doesn't describe a result. "Prepare a source-linked summary of recent issues so engineering leads don't have to read every issue before their weekly planning meeting" identifies an audience (engineering leads), an output (a source-linked summary), a purpose (preparing for planning), and the difficulty it reduces (reading every issue by hand).
 
 An issue is a GitHub record used to track a request, question, or problem. Reading many issues to identify themes requires interpretation. Checking whether one required field is empty usually needs only a fixed rule. Choose the approach that matches the work rather than adding an agent to every step.
 

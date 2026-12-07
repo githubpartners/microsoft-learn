@@ -1,4 +1,4 @@
-# Unit 2: Understand what drives Copilot costs
+# Unit 2: Understand the Copilot cost model
 
 Before you start AI-assisted work, estimate its cost in AI credits and compute.
 
@@ -92,7 +92,7 @@ If an option doesn't show up:
 
 - **Individual plans** (Copilot Pro, Copilot Pro+, and Copilot Max) come with a monthly allowance. Paid usage beyond the allowance becomes available only after you set a budget for it.
 
-- **Copilot Business and Copilot Enterprise**: each license adds a fixed number of credits to one shared pool every month, and everyone in the organization or enterprise uses credits from that pool. For example, 100 Copilot Business Licenses at 1,900 credits each share a pool of 190,000 credits. An authorized administrator can disable **AI credit paid usage** to prevent charges beyond the included credits.
+- **Copilot Business and Copilot Enterprise**: each license adds a fixed number of credits to one shared pool every month, and everyone in the organization or enterprise uses credits from that pool. For example, 100 Copilot Business licenses at 1,900 credits each share a pool of 190,000 credits. An authorized administrator can disable **AI credit paid usage** to prevent charges beyond the included credits.
 
 
 On individual plans, part of the allowance is a flexible amount that GitHub can change over time. Copilot Free uses Auto or Copilot Fusion Standard, depending on the client.

@@ -44,4 +44,4 @@ Here are additional resources to deepen your GitHub Copilot and agent workflow k
 
 ## **Provide feedback**
 
-Use the[ ](https://github.com/githubpartners/microsoft-learn/issues/new/choose)[GitHub Community feedback](https://github.com/githubpartners/microsoft-learn/issues/new/choose) issue form to provide content feedback or suggested changes for this Microsoft Learn module. GitHub maintains this content and a team member will triage the request. Thank you for taking the time to improve our content!
+Use the [MS Learn Module Update Request](https://github.com/githubpartners/microsoft-learn/issues/new/choose) issue form to provide content feedback or suggested changes for this Microsoft Learn module. GitHub maintains this content and a team member will triage the request. Thank you for taking the time to improve our content! We'll review your feedback as soon as possible and consider it for future content updates.

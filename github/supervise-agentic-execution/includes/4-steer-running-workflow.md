@@ -56,9 +56,9 @@ The agent reads your message after it finishes its current action. If continuing
 
 ### Clarify the task or request a scope change
 
-- **Clarification:** explains how to meet the current requirement. **Example:** "Show amounts in millions with one decimal place."
+- **Clarification:** explains how to meet the current requirement. For example, "Show amounts in millions with one decimal place."
 
-- **Scope change:** adds work and needs the task owner's decision, in its own issue. **Example:** "Also draft the leadership slides from the summary."
+- **Scope change:** adds work and needs the task owner's decision, in its own issue. For example, "Also draft the leadership slides from the summary."
 
 Work that expands without that decision is **scope creep**: the task grows one small request at a time, and nobody decided to expand it.
 
@@ -85,6 +85,6 @@ If the action is outside scope, withhold authorization where possible and steer 
 
 ### Pause if the source changes
 
-Inputs can change mid-task too. **Example:** The data owner revises West's figures while the agent is updating the summary.
+Inputs can change mid-task too. For example, the data owner revises West's figures while the agent is updating the summary.
 
 A changed source changes what "correct" means. The session operator stops the session, and the task owner decides which version of the figures applies.

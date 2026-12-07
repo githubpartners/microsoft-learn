@@ -124,7 +124,7 @@ For a complex task, you might:
 
 1. Continue the session as the work evolves.
 
-This creates a more deliberate workflow than repeatedly starting new sessions without carrying forward the relevant context.
+This is more deliberate than repeatedly starting new sessions and losing relevant context.
 
 ## **A practical context checklist**
 

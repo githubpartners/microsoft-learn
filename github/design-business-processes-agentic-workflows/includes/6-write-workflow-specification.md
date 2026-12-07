@@ -1,4 +1,4 @@
-## **Unit 6 — Write the Workflow Specification**
+# **Unit 6 — Write a Workflow Specification**
 
 A workflow specification turns your design into an agreement that an implementer and reviewer can use. It explains what the workflow must do, what it must not do, and how its result will be evaluated.
 
@@ -8,7 +8,7 @@ You don't need to write configuration syntax first. Begin with the business requ
 
 GitHub's creation guidance describes an agentic workflow source file in .github/workflows/. The Markdown source contains configuration at the top, called frontmatter, followed by natural-language instructions.
 
-The source is compiled into an Actions .lock.yml file. Review and commit both files. The Markdown describes the workflow; the compiled file enables its execution through Actions. Ordinary Actions doesn't directly execute the Markdown body.
+The source is compiled into an Actions .lock.yml file. Review and commit both files. The Markdown describes the workflow; the compiled file enables its execution through Actions. Ordinary Actions workflows don't directly execute the Markdown body.
 
 Recognize the main configuration concepts:
 

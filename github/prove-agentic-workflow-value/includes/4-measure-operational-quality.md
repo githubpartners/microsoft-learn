@@ -61,27 +61,34 @@ The missing West change matters more than its size suggests. The current summary
 
 ## Read the trial results
 
-Suppose the trial had ten requests and twelve attempts over five business days. Here's what happened to the ten requests:
+Suppose the trial included ten requests and twelve attempts over five business days. Each request had an initial attempt, and two requests required a second attempt.
 
-- A person accepted 7 on the first attempt. During one of them, the agent asked for access to a spreadsheet outside the agreed sources. The report owner declined, the agent finished with the approved sources, and the output passed the planned review without corrections.
+Here's what happened:
 
-- 2 had a verified defect in the first output, such as a wrong figure. The team corrected them, and a person then accepted them.
+- A person accepted 7 requests on the first attempt. During one of these requests, the agent asked for access to a spreadsheet outside the agreed sources. The report owner declined the request, the agent completed the work using the approved sources, and the output passed the planned review without corrections.
 
-- 1 asked for a comparison with a draft nobody attached. The agent asked for the missing draft, but nobody supplied it before the cutoff. The request ended with an incomplete output and was classified as Partial, with no verified defect.
+- The first outputs for 2 requests had verified defects, such as an incorrect figure. Each request required one additional attempt and another review before a person accepted it.
 
-The three requests that weren't accepted on the first attempt used the other five attempts. Each one needed rework and an additional review. Only two requests had an exception: the access request and the missing draft. The wrong figures needed rework but weren't exceptions, because the work didn't need a person's decision to continue, and the reviewer caught the errors at the planned review. A person reviewed all ten first outputs. Request-based rates use the ten requests, not the twelve attempts; the recovery rate uses the two exceptions.
+- The remaining request required a comparison with a draft that nobody had attached. The agent asked for the missing draft, but nobody supplied it before the cutoff. The request ended after its first attempt with an incomplete output and was classified as Partial. It had no verified defect.
 
-The final buckets are 9 Accepted, 1 Partial, 0 Failed, and 0 Unresolved. The other measures overlap these buckets. They aren't additional classifications. The mappings below describe this trial, not fixed rules for future trials.
+The ten requests produced ten initial attempts. Correcting the two defective outputs added two attempts, bringing the total to twelve. A person reviewed all ten initial outputs and the two corrected outputs.
 
-| **Measure** | Count | **Rate** | **Classification mapping in this trial** |
+Two requests encountered exceptions: the declined access request and the missing draft. The access exception was resolved because the work continued using approved sources. The missing-draft exception remained unresolved. The incorrect figures were defects rather than exceptions because the workflow could continue without a separate decision from the task owner.
+
+Request-based rates use the ten requests as their denominator. The recovery rate uses the two exceptions.
+
+The final classifications are 9 Accepted, 1 Partial, 0 Failed, and 0 Unresolved. The other measures overlap these classifications; they aren't additional classifications. The mappings below describe this trial, not fixed rules for future trials.
+
+| **Measure** | **Count** | **Rate** | **Classification mapping in this trial** |
 | --- | --- | --- | --- |
-| Accepted requests | 9 of 10 requests | 90% | All 9 requests classified as Accepted, including 2 accepted after correction. |
+| Accepted requests | 9 of 10 requests | 90% | 7 requests accepted on the first attempt and 2 accepted after correction. |
 | First-pass acceptance | 7 of 10 requests | 70% | 7 of the 9 Accepted requests were accepted on the first attempt. |
-| Partial requests | 1 of 10 requests | 10% | The 1 request classified as Partial; its output wasn't accepted. |
-| Requests needing rework | 3 of 10 requests | 30% | 2 requests classified as Accepted after correction and 1 as Partial. |
-| Requests with exceptions | 2 of 10 requests | 20% | 1 request accepted on the first attempt without rework (the declined access request) and 1 as Partial (the missing draft). The 2 corrected requests had defects, not exceptions. |
-| Resolved exceptions (recovery rate) | 1 of 2 exceptions | 50% | The access request's exception was resolved, because the work continued within the agreed limits. The missing draft never arrived, so the Partial request's exception stays unresolved, even though the request is closed. |
-| Requests needing additional review | 3 of 10 requests | 30% | The same 3 requests as rework, because every correction needs another review. The access request needed only a decision and the planned review. |
-| Requests where the first output had a verified defect | 2 of 10 requests | 20% | 2 requests classified as Accepted after correction; the Partial request had no verified defect. |
+| Partial requests | 1 of 10 requests | 10% | The missing-draft request was classified as Partial, and its output wasn't accepted. |
+| Requests not accepted on the first attempt | 3 of 10 requests | 30% | 2 requests were accepted after correction, and 1 was classified as Partial. |
+| Requests needing rework | 2 of 10 requests | 20% | The 2 requests with verified defects required correction. |
+| Requests with exceptions | 2 of 10 requests | 20% | The declined access request and the missing-draft request encountered exceptions. |
+| Resolved exceptions (recovery rate) | 1 of 2 exceptions | 50% | The access exception was resolved; the missing-draft exception remained unresolved. |
+| Requests needing additional review | 2 of 10 requests | 20% | The 2 corrected outputs required another review. |
+| Requests where the first output had a verified defect | 2 of 10 requests | 20% | Both requests were accepted after correction. |
 
 Read related measures in pairs, and treat what they suggest as a question to check, not a conclusion. Steady acceptance with a rising rework rate suggests quality slipped. Before you conclude that, check three things: the types of errors behind the rework, how hard the tasks were compared with the last period, and how many requests the team sent. A harder mix of tasks can raise rework without any change in the workflow, and a busier week can raise accepted requests without any change in quality.

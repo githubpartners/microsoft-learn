@@ -28,4 +28,4 @@ In this module, you learned how to:
 
 - [Risks and mitigations](https://docs.github.com/en/copilot/concepts/agents/cloud-agent/risks-and-mitigations) lists the built-in protections, such as the agent being unable to approve or merge its own pull request.
 
-- Reviewing output from Copilot
+- [Review output from Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/review-copilot-output) explains how to review pull requests that Copilot creates before you accept them.

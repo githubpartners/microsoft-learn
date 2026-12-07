@@ -1,4 +1,4 @@
-## **Unit 5 — Choose the Workflow Pattern**
+# **Unit 5 — Choose a Workflow Pattern**
 
 A workflow pattern is a reusable way to organize work. Choose it from the question the process needs to answer, not from the tools you want to try.
 

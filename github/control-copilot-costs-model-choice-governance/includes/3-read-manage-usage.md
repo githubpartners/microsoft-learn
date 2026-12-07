@@ -165,7 +165,7 @@ Pick the control by what you need to limit:
 
 - **Any charge beyond included credits:** disable the **AI credits paid usage** policy. GitHub enables it by default for organizations and enterprises, and disabling it doesn't share the pool fairly among people.
 
-- **Expensive models:** **model policies**. When an enterprise or organization Disabled models aren't available to users, to Auto, or to Copilot Fusion. Enterprise administrators can also disable a model for Copilot Fusion only. Model policies don't cover code review and don't cap spending.
+- **Expensive models:** **model policies**. Models that an enterprise or organization sets to Disabled aren't available to users, Auto, or Copilot Fusion. Enterprise administrators can also disable a model for Copilot Fusion only. Model policies don't cover code review and don't cap spending.
 
 For example, the billing manager can set a $5 USD user budget before usage begins. GitHub calculates the equivalent AI credit limit using its [current conversion rate](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing#how-can-i-control-costs-with-budgets). Usage stops at the limit. Copilot doesn't switch to a cheaper model.
 
@@ -281,4 +281,4 @@ Use what you learned to improve one habit at a time. Write down your answers:
 
 - **Frequency:** Which tasks do you do most often? The biggest savings usually come from them.
 
-Pick one task and one to three habits from this unit to try for a week. Write down what success looks like, for example, "fewer follow-up prompts to correct the code." After the week, check the AI usage report and the quality of the results. Compare cost and result quality.
+Pick one task and one to three habits from this unit to try for a week. Write down what success looks like, for example, "fewer follow-up prompts to correct the code." After the week, check the AI usage report and the quality of the results. Compare cost and result quality. Share what worked and pick up tips from others in the [Copilot Conversations](https://github.com/orgs/community/discussions/categories/copilot-conversations) category of GitHub Community discussions.

@@ -1,4 +1,4 @@
-## **Unit 4 — Define Decision Rights**
+# **Unit 4 — Define Decision Rights**
 
 Decision rights describe who may decide and who remains accountable. They prevent a recommendation from silently becoming an authorized action.
 

@@ -19,13 +19,13 @@ quiz:
     choices:
     - content: "Pick the most capable model, so the first results look strong."
       isCorrect: false
-      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review <u>Questions to ask before you start a trial</u>."
+      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review the \"Ask these questions before you start a trial\" section."
     - content: "Record the baseline for ten similar summary requests and write the acceptance checklist in the workflow's issue."
       isCorrect: true
-      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review <u>Questions to ask before you start a trial</u>."
+      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review the \"Ask these questions before you start a trial\" section."
     - content: "Run the trial for a week, and then set targets that fit the results."
       isCorrect: false
-      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review <u>Questions to ask before you start a trial</u>."
+      explanation: "Without a baseline and criteria set in advance, any result looks good. Targets set after the trial tend to match the results. Review the \"Ask these questions before you start a trial\" section."
   - content: "The agent's run shows **Success**, and its description says \"all figures checked against the source file.\" No record shows which figures it checked. What do you do?"
     choices:
     - content: "Accept the summary, because the run succeeded and the description names the right file."
@@ -41,46 +41,46 @@ quiz:
     choices:
     - content: "90%"
       isCorrect: true
-      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review <u>Choose consistent measures</u>."
+      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review the \"Choose consistent measures\" section."
     - content: "75%"
       isCorrect: false
-      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review <u>Choose consistent measures</u>."
+      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review the \"Choose consistent measures\" section."
     - content: "9 of 12 attempts, so 75% for the trial"
       isCorrect: false
-      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review <u>Choose consistent measures</u>."
+      explanation: "Acceptance rate divides accepted requests by all requests: 9 / 10 = 90%. Dividing by attempts mixes two groups. Review the \"Choose consistent measures\" section."
   - content: "The trial's batch cost $97 USD, including two retries and one request nobody accepted. A person accepted nine requests. What's the fair cost per accepted outcome?"
     choices:
     - content: "$97 USD divided by 12 attempts, about $8.08 USD."
       isCorrect: false
-      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review <u>Include the whole cost boundary</u>."
+      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review the \"Include the whole cost boundary\" section."
     - content: "$97 USD divided by 9 accepted requests, about $10.78 USD."
       isCorrect: true
-      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review <u>Include the whole cost boundary</u>."
+      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review the \"Include the whole cost boundary\" section."
     - content: "$97 USD minus the cost of the unaccepted request, divided by 9."
       isCorrect: false
-      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review <u>Include the whole cost boundary</u>."
+      explanation: "Retries and unaccepted work still cost money, so they stay in the batch, and you divide by the outcomes a person accepted. Review the \"Include the whole cost boundary\" section."
   - content: "Three summaries in a trial kept an outlook sentence that the figures don't support. What change addresses the cause?"
     choices:
     - content: "Add \"Name a source for every claim or mark it unsupported\" to the prompt, then check similar requests with the same checklist."
       isCorrect: true
-      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review <u>Match the change to the cause</u>."
+      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review the \"Match the change to the cause\" section."
     - content: "Switch to a larger model and rewrite the prompt at the same time, to fix it faster."
       isCorrect: false
-      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review <u>Match the change to the cause</u>."
+      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review the \"Match the change to the cause\" section."
     - content: "Correct each of the three summaries by hand and keep the workflow as it is."
       isCorrect: false
-      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review <u>Match the change to the cause</u>."
+      explanation: "Change one instruction at a time and check whether it reduces unsupported claims. Changing the model and prompt together hides which helped, while fixing summaries by hand leaves the cause in place. Review the \"Match the change to the cause\" section."
   - content: "Nine of ten summaries match their sources. One has a figure that doesn't match its source row. How do you report the result?"
     choices:
     - content: "Report 100% accuracy, because the wrong figure is small."
       isCorrect: false
-      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review <u>Apply the quality check to a draft comparison</u>."
+      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review the \"Apply the quality check to a draft comparison\" section."
     - content: "Leave that summary out as an outlier."
       isCorrect: false
-      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review <u>Apply the quality check to a draft comparison</u>."
+      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review the \"Apply the quality check to a draft comparison\" section."
     - content: "Report the unsupported figure as its own finding, and count that summary as partial."
       isCorrect: true
-      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review <u>Apply the quality check to a draft comparison</u>."
+      explanation: "One unsupported figure makes the output partial, however well the rest reads. Report it separately so an average doesn't hide it. Review the \"Apply the quality check to a draft comparison\" section."
   - content: "The trial reduced human effort, measured cost, and median time to acceptance, but accepted 9 of 10 summaries compared with 10 of 10 at baseline. What should the team do next, and which evidence supports that decision?"
     choices:
     - content: "Expand immediately, because lower cost and faster delivery prove ROI and preserved quality."

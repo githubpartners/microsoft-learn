@@ -1,4 +1,4 @@
-# Unit 2: Human Control Points
+# Unit 2: Define Human Control Points
 
 An agent can prepare a deliverable, but a person decides whether it's ready to go to leadership. With this unit, you can decide in advance where a person must step in, so the agent never makes a decision that belongs to you, such as what goes to leadership or a client.
 
@@ -6,7 +6,7 @@ An agent can prepare a deliverable, but a person decides whether it's ready to g
 
 ## Decide where a person must intervene
 
-A key principle helps reduce risk: the agent proposes, and people accept. That acceptance happens at **gates**. At each gate, someone decides whether the work can proceed. GitHub settings can enforce some of those decisions.
+A key principle helps reduce risk: The agent proposes work, and a person decides whether to accept it. That acceptance happens at **gates**. At each gate, someone decides whether the work can proceed. GitHub settings can enforce some of those decisions.
 
 **Acceptance criteria** are the conditions the result must meet, such as "every number matches the figures file." Some gates are GitHub settings that block the work until a person acts. Others are team agreements that you write, with the person who decides, in the task's issue.
 

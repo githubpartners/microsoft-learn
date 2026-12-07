@@ -2,13 +2,13 @@
 
 Limit the agent's access to what the task requires. For example, checking a report against approved figures doesn't require client contracts or passwords.
 
-Decide what the agent may read, change, and run. **Least privilege** means giving the agent only the access the task needs. Low-risk actions that someone approved, and that you can undo, can run on their own. Riskier actions need a person's approval.
+Decide what the agent may read, change, and run. **Least privilege** means giving the agent only the access the task needs. Low-risk actions that someone has approved and that you can undo can run on their own. Riskier actions need a person's approval.
 
 ## Check the agent's access
 
 For a report update, give the agent the report and its approved source. Leave out client contracts, other clients' files, passwords, and other repositories unless the task requires them. Check these boundaries before you start:
 
-- **Repository and files:** allow changes only to the files the task needs, for example report/q3-summary.md. Team agreement: list allowed files in the task's issue. Before you accept the work, check which files the agent actually changed.
+- **Repository and files:** allow changes only to the files the task needs, for example, `report/q3-summary.md`. Team agreement: list allowed files in the task's issue. Before you accept the work, check which files the agent actually changed.
 
 - **Tools and actions:** allow only what the agent needs to inspect, edit, and test the fix. GitHub setting: the repository administrator limits connected tools and internet access. On GitHub.com, choose **Always ask** under **Tool permissions**. By default, Copilot's internet access allows the locations used to install tools, packages, and libraries, so a task can add outside code. Only a repository administrator can block those downloads, and blocking them stops tasks that need outside code to build or test.
 
@@ -123,7 +123,7 @@ A **code owner** is a person or team that a repository designates to review spec
 
 **Example review rule:** the change needs two different authorized human reviewers: a code owner and a second reviewer. Neither may have collaborated with Copilot. In this example, people who start or help steer the agent's task count as collaborators. If a real repository has stricter rules, follow those.
 
-A rule decides whether a code owner must approve. In the repository's settings, the repository administrator adds a rule that requires the example's reviews, including review from the code owners, before a merge.
+Repository rules determine whether a code owner must approve the changes. In the repository's settings, the repository administrator adds a rule that requires the example's reviews, including review from the code owners, before a merge.
 
 Also find out who can skip the requirement. It only counts reviews, so the team checks that each reviewer is eligible. The repository administrator configures the required reviewers and checks in the repository settings.
 
@@ -180,9 +180,9 @@ To set up a Space, follow this quarterly-report example shown in the screenshot:
 
 1. Type your next instruction in the chat box at the top of the Space.
 
-When the report owner adds a new open question to plan.md, the next chat in the Space already knows about it, and no one needs to upload anything. A teammate who opens the shared Space starts from the same plan.
+When the report owner adds an open question to `plan.md`, it becomes available as context in the next chat in the Space, and no one needs to upload anything. A teammate who opens the shared Space starts from the same plan.
 
-The new chat knows only what the Space holds, so check plan.md before you rely on it.
+A chat can use only the sources included in the Space, so verify that `plan.md` is current before relying on it.
 
 ### Give each kind of work its own agent
 

@@ -30,9 +30,9 @@ By the end of this module, you're able to:
 
 ### **Prerequisites**
 
-- Familiarity with the basic GitHub concepts introduced in Module 1.
+- Familiarity with basic GitHub concepts. For an overview, see [About GitHub and Git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git).
 
-- An understanding of a business process you'd like to improve.
+- An understanding of a business process you'd like to improve, such as preparing a weekly status report, triaging new issues, or reviewing changes before a release.
 
 No programming experience or running workflow is required. The design activities can be completed in a document. Accessing private repositories or implementing a workflow requires appropriate authorization and setup.
 

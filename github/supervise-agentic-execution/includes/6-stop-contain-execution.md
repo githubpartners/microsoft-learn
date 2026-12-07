@@ -1,4 +1,4 @@
-# Unit 6: Stop and Contain
+# Unit 6: Stop and Contain Execution
 
 If the agent changes the approved figures or works outside the agreed files, stop it before it can continue. With this unit, you can stop an agent in one step and know what's left to clean up. If something goes wrong, you can stop it before it reaches leadership, a client, or another system.
 

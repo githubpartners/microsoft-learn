@@ -1,4 +1,4 @@
-## **Unit 3 — Map the Business Process**
+# **Unit 3 — Map the Business Process**
 
 A process map describes how work moves from a starting event to a result. A table or numbered sequence is enough; you don't need a diagram or technical workflow file.
 
